@@ -22,14 +22,14 @@ assets/       project screenshots used in the work section
 2. Selected work: EasyData Shop and Marc Brainwav Premium Deals, plus an "Also built" list
 3. What I do: websites, online stores, landing pages, launch and handover
 4. How I work: four steps from first conversation to handover
-5. Security work: intentionally empty placeholder, see below
+5. Security work: the Introduction to Hacking certification (Great Learning), plus rows deliberately left unlisted, see below
 6. About, then contact
 
 ## A note on the security section
 
-The cybersecurity section is deliberately empty. It lists no courses, tools, certificates or experience until each one is actually completed, with its real name, issuer and date. The copy on the page says exactly that and invites anyone who needs the current status to ask directly.
+The security section lists exactly one item: the **Introduction to Hacking** certification from **Great Learning**, recorded as a completed certification and nothing more. No hacking skills, security tooling, penetration testing or hands-on assessment work are claimed anywhere on the page, and the copy says so in plain words.
 
-When real detail is available, replace the three "Not listed yet" rows in `index.html` under `#security` with the verified items, and swap the `Placeholder` tag for a real one.
+Tools and platforms, plus practice and write-ups, are still "Not listed yet". When that detail is real, add it to the matching row in `index.html` under `#security` and drop the "Not listed yet" label. Do not add a course, tool or certificate before it is actually finished.
 
 ## Deploying
 
