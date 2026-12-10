@@ -1,6 +1,7 @@
-# Dremo — portfolio
+# Fini Ignatius Selorm (Dremo) — portfolio
 
-A single-page personal portfolio for Dremo, a web builder based in Accra, Ghana.
+A single-page personal portfolio for Fini Ignatius Selorm, who goes by Dremo, a
+web builder based in Accra, Ghana.
 
 Live at **https://finiselormignatus-spec.github.io/dremo-portfolio/** (GitHub Pages, `main` branch, root).
 
