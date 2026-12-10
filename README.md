@@ -2,6 +2,8 @@
 
 A single-page personal portfolio for Dremo, a web builder based in Accra, Ghana.
 
+Live at **https://finiselormignatus-spec.github.io/dremo-portfolio/** (GitHub Pages, `main` branch, root).
+
 Plain HTML, CSS and a little vanilla JavaScript. No build step, no dependencies, no framework. Open `index.html` and it runs.
 
 ## Run it locally

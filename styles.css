@@ -552,7 +552,7 @@ section { scroll-margin-top: 84px; }
   overflow: hidden;
 }
 
-.contact__item.contact__item--half { grid-column: span 3; }
+.contact__item--half { grid-column: span 3; }
 
 .contact__item:hover {
   border-color: rgba(243, 201, 107, 0.45);
@@ -612,6 +612,7 @@ section { scroll-margin-top: 84px; }
 @media (max-width: 960px) {
   .cards { grid-template-columns: 1fr; }
   .contact__grid { grid-template-columns: repeat(2, 1fr); }
+  .contact__item, .contact__item--half { grid-column: span 1; }
   .about { grid-template-columns: 1fr; }
   .about__aside { max-width: 520px; }
 }
@@ -621,8 +622,8 @@ section { scroll-margin-top: 84px; }
   .nav__links { display: none; }
   .svc { grid-template-columns: 1fr; }
   .hero__meta { gap: 22px 34px; }
-  .contact__grid { grid-template-columns: 1fr; }
-  .contact__item, .contact__item--half { grid-column: span 1; }
+  .contact__grid { grid-template-columns: minmax(0, 1fr); }
+  .contact__item, .contact__item--half { grid-column: 1 / -1; }
   .foot { justify-content: center; text-align: center; }
   .section__head { grid-template-columns: 1fr; }
   .section__head p { grid-column: 1; }
